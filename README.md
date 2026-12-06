@@ -1,8 +1,5 @@
 # Financial Analytics (BCB701) – CCA: Equity Portfolio Analysis in Snowflake
 
-**Rishika Gitta · USN 1BY23CB043 · Roll number R = 43**
-BMS Institute of Technology and Management · CSBS · Semester VII · AY 2026–27
-
 ## Assignment derived from R = 43
 - **Basket** (index = (43 + 13k) mod 67): APOLLOHOSP, BOSCHLTD, HDFCBANK, HCLTECH, ADANIENT
 - **Crypto:** XRP-USD · **Benchmark:** NIFTY 50 (^NSEI)
